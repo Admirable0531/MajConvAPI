@@ -1,0 +1,87 @@
+[
+  {
+    "folderName": "conflict",
+    "matchedRows": [
+      {
+        "id": "7cd1080bb50985c0959b55bf1523fb3dcc875f31",
+        "title": "conflict",
+        "folder_name": "7cd1080bb50985c0959b55bf1523fb3dcc875f31",
+        "version_name": "MURASAKi"
+      },
+      {
+        "id": "ae214513a0d21125291c9566dfdb0fcb1fdd1d2b",
+        "title": "conflict",
+        "folder_name": "ae214513a0d21125291c9566dfdb0fcb1fdd1d2b",
+        "version_name": "MURASAKi"
+      }
+    ]
+  },
+  {
+    "folderName": "御旗のもとに",
+    "matchedRows": [
+      {
+        "id": "7f4af8b51f705f9ede8acd84a144260cbce971fd",
+        "title": "御旗のもとに",
+        "folder_name": "7f4af8b51f705f9ede8acd84a144260cbce971fd",
+        "version_name": "maimai PLUS"
+      },
+      {
+        "id": "b30e038bc6feef76ca230e42eccb8fbc82af3364",
+        "title": "御旗のもとに",
+        "folder_name": "b30e038bc6feef76ca230e42eccb8fbc82af3364",
+        "version_name": "maimai PLUS"
+      }
+    ]
+  },
+  {
+    "folderName": "Link",
+    "matchedRows": [
+      {
+        "id": "b4b9c3657f9fc3473f4830b94a959519ea7719ef",
+        "title": "Link",
+        "folder_name": "b4b9c3657f9fc3473f4830b94a959519ea7719ef",
+        "version_name": "maimai PLUS"
+      },
+      {
+        "id": "d0517071aa376e797705058bbad4b658954b9930",
+        "title": "Link",
+        "folder_name": "d0517071aa376e797705058bbad4b658954b9930",
+        "version_name": "maimai PLUS"
+      }
+    ]
+  },
+  {
+    "folderName": "Monochrome Rainbow",
+    "matchedRows": [
+      {
+        "id": "3518bc9d23abfd495e1b8a6cd3562cb1b7fb60bb",
+        "title": "Monochrome Rainbow",
+        "folder_name": "3518bc9d23abfd495e1b8a6cd3562cb1b7fb60bb",
+        "version_name": "GreeN PLUS"
+      },
+      {
+        "id": "ecbd38e6f7ef2a84a5a30245fe1b88c11cf76136",
+        "title": "Monochrome Rainbow",
+        "folder_name": "ecbd38e6f7ef2a84a5a30245fe1b88c11cf76136",
+        "version_name": "GreeN PLUS"
+      }
+    ]
+  },
+  {
+    "folderName": "コネクト",
+    "matchedRows": [
+      {
+        "id": "1d2977503b4d942880dca769f972c9d7d4d14f5c",
+        "title": "コネクト",
+        "folder_name": "1d2977503b4d942880dca769f972c9d7d4d14f5c",
+        "version_name": "maimai"
+      },
+      {
+        "id": "2f43f2079f7dfeabaa9905ce966883d43e527ab5",
+        "title": "コネクト",
+        "folder_name": "2f43f2079f7dfeabaa9905ce966883d43e527ab5",
+        "version_name": "maimai"
+      }
+    ]
+  }
+]
