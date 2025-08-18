@@ -143,21 +143,6 @@ router.get('/:songId/maidata.txt', (req, res) => {
   return res.type('text/plain; charset=utf-8').send(out);
 });
 
-// Keep media helpers
-router.get('/:songId/track', (req, res) => {
-  const p = path.join(RESOURCES_DIR, req.params.songId, 'track.mp3');
-  if (!fs.existsSync(p)) return res.status(404).end();
-  res.sendFile(p);
-});
-
-router.get('/:songId/image', (req, res) => {
-  const p1 = path.join(RESOURCES_DIR, req.params.songId, 'bg.png');
-  const p2 = path.join(RESOURCES_DIR, req.params.songId, 'bg.jpg');
-  if (fs.existsSync(p1)) return res.sendFile(p1);
-  if (fs.existsSync(p2)) return res.sendFile(p2);
-  res.status(404).end();
-});
-
 router.get('/:songId/video', (req, res) => {
   const p = path.join(RESOURCES_DIR, req.params.songId, 'pv.mp4');
   if (fs.existsSync(p)) return res.sendFile(p);

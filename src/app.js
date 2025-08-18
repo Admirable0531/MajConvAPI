@@ -8,6 +8,7 @@ import songsRoutes from './routes/songs.routes.js';
 import metaRoutes from './routes/meta.routes.js';
 import maichartRoutes from './routes/maichart.js';
 import path from 'path';
+import fs from 'fs';   // ✅ needed
 import { fileURLToPath } from 'url';
 
 const app = express();
@@ -30,6 +31,37 @@ initSchema();
 app.use('/', songsRoutes);
 app.use('/', metaRoutes);
 app.use('/maichart', maichartRoutes);
+
+//
+// === Asset Fallbacks ===
+//
+
+// 🎵 track.mp3 → fallback to track.ogg
+app.get('/:id/track.mp3', (req, res) => {
+  const dir = path.join(__dirname, '../../resources', req.params.id);
+  const mp3Path = path.join(dir, 'track.mp3');
+  const oggPath = path.join(dir, 'track.ogg');
+
+  if (fs.existsSync(mp3Path)) return res.sendFile(mp3Path);
+  if (fs.existsSync(oggPath)) return res.sendFile(oggPath);
+
+  res.status(404).send('Not found');
+});
+
+app.get('/:id/bg.png', (req, res) => {
+  const dir = path.join(__dirname, '../../resources', req.params.id);
+  const pngPath = path.join(dir, 'bg.png');
+  const jpgPath = path.join(dir, 'bg.jpg');
+  const placeholder = path.join(__dirname, '../../resources/placeholder.png');
+
+  if (fs.existsSync(pngPath)) return res.sendFile(pngPath);
+  if (fs.existsSync(jpgPath)) return res.sendFile(jpgPath);
+  return res.sendFile(placeholder);
+});
+
+//
+// Static fallback (must be LAST so custom routes win)
+//
 app.use('/', express.static(path.join(__dirname, '../../resources')));
 
 const PORT = process.env.PORT || 5000;
